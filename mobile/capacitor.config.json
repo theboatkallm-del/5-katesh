@@ -1,0 +1,9 @@
+{
+  "appId": "al.lojapesekateshi.app",
+  "appName": "Pesëkatëshi",
+  "webDir": "www",
+  "backgroundColor": "#05323b",
+  "android": {
+    "allowMixedContent": false
+  }
+}
